@@ -57,15 +57,7 @@ private Leader leader;
       public void setNumParties(int parties){
       this.NumParties = parties;
       }
-      
-      public int getNumReps(){
-         return numReps;
-      }
-        
-      public void setNumReps(int reps){
-      this.numReps = reps;
-      }
-      
+
       public String getName(){
          return name;
       }
@@ -82,6 +74,14 @@ private Leader leader;
       this.ideology = ideology;
       }
       
+       public int getNumReps(){
+         return numReps;
+      }
+        
+      public void setNumReps(int reps){
+      this.numReps = reps;
+      }
+
       public int getElectionsWon(){
          return electionsWon;
       }
