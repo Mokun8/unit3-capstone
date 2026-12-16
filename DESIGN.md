@@ -2,7 +2,6 @@
 
 **Why is this topic personal or humorous to you?**
 I am interestd in politics so I made political parties
-
 **What does each class represent and why does the primary class contain an object of the second class?**
 Primary class represents a political party, secondary class represents a party leader, third class tests the first two classes. 
 The primary class contains an object of the second class because a leader is part of the party

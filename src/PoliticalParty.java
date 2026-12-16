@@ -1,6 +1,6 @@
 public class PoliticalParty {
 
-public static int NumParties = 0;
+private static int NumParties = 0;
 
 private String name;
 private String ideology;
@@ -50,7 +50,13 @@ private Leader leader;
          + leader;
          }
       
-
+      public static int getNumParties(){
+         return NumParties;
+      }
+        
+      public void setNumParties(int parties){
+      this.NumParties = parties;
+      }
       
       public int getNumReps(){
          return numReps;
@@ -107,6 +113,15 @@ private Leader leader;
       public void setInCoalition(boolean inCoalition){
       this.inCoalition = inCoalition;
       }
+      
+      public Leader getLeader(){
+         return leader;
+      }
+        
+      public void setLeader(Leader leaderA){
+      this.leader = leaderA;
+      }
+      
 
       
       public static void main(String[] args){

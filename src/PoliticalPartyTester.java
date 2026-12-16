@@ -8,7 +8,7 @@ public class PoliticalPartyTester{
         PoliticalParty newParty = new PoliticalParty("Strength and Reform", "Authoritarian Far-Right", 14.03, leader2);
    
 
-        System.out.println(PoliticalParty.NumParties + " Parties");
+        System.out.println(PoliticalParty.getNumParties() + " Parties");
         System.out.println(coalitionParty);
         System.out.println(oppositionParty);
         System.out.println(newParty);
