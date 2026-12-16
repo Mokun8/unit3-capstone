@@ -118,8 +118,8 @@ private Leader leader;
          return leader;
       }
         
-      public void setLeader(Leader leaderA){
-      this.leader = leaderA;
+      public void setLeader(Leader leader){
+      this.leader = leader;
       }
       
 
